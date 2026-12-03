@@ -1,3 +1,7 @@
+---
+title: Noble C. Harasha's Homepage
+---
+
 ### About
 
 I am a first-year PhD student in Computer Science at Georgia Tech, in the theory group.
