@@ -3,7 +3,9 @@
 ### About
 
 I am a first-year PhD student in Computer Science at Georgia Tech, in the theory group.
-My research interests are in distributed, randomized algorithms, dynamic networks, Markov chain Monte Carlo (MCMC) methods, and brain modeling.
+My research interests are in distributed, randomized algorithms, dynamic networks, graph theory, and Markov chain Monte Carlo (MCMC) methods.
+On the applied side (using these mathematical tools), I am interested in the study of <q>collectives</q>: from the spin systems of statistical mechanics, to the insect colonies and bird flocks of nature, to systems of socially-interacting humans.
+On a separate front, I am also interested in brain modeling work. 
 I am advised by Dana Randall.
 
 I completed my undergraduate studies at MIT, majoring in Mathematics with Computer Science.
